@@ -40,7 +40,7 @@ The input file must be with next columns and with the same order:
 
 #### **Checklist** before import
 
-The next elements its necessary to be created before import
+The values of next columns must be exist before import.
 
  * 'tipus_element'
  * 'tipus_posicio'
